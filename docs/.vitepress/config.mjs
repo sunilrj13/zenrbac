@@ -1,6 +1,7 @@
 import { defineConfig } from 'vitepress';
 
 export default defineConfig({
+  base: '/zenrbac/',
   title: 'ZenRBAC',
   description: 'Universal Isomorphic RBAC and Context-Aware Access Control Engine',
   lang: 'en-US',
